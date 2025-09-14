@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "name": "Stanley Oirere",
+      "email": "stanleyoirere6@gmail.com",
+      "password": "$2b$10$IseXmeCxg9/jd7o9u5zAleKTfioqN7iNVWcULwYSGpTG8vgnFipZu",
+      "balance": 0
+    }
+  ],
+  "transactions": []
+}
